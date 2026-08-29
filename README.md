@@ -6,7 +6,6 @@ Python scripts for interpreting well log data from a real borehole (**KGD6A2**),
 
 `KGD6A2_Combine.xlsx` — continuous well log data over **1800–2286 m** depth (487 samples), including Caliper, Gamma Ray, Neutron Porosity (NPHI), Bulk Density (RHOB), Sonic (Dt), Shear Sonic (SDt), four resistivity curves, and pre-computed compressional/shear velocities (Vp, Vs).
 
-> Note: This dataset does not include an SP (Spontaneous Potential) curve.
 
 ## Contents
 
